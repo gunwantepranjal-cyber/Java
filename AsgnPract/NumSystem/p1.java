@@ -1,0 +1,15 @@
+import java.util.*;
+class NumberSys{
+	public static void main(String[] args){
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter numbers:");
+		int num = sc.nextInt();
+		System.out.print("factors of "+num+" are ");
+		for(int i = 1 ; i <= num ; i++){
+			if(num%i==0){
+				System.out.print(i+",");
+			}
+		}
+			System.out.println();
+	}
+}
